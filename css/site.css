@@ -823,3 +823,6 @@ body { background: #fff; }
 @media (min-width: 1101px) {
   .beehiiv-embed { margin-top: -23px; }
 }
+
+/* Registered mark — small and raised so it doesn't interrupt the sentence */
+.reg { font-size: 0.5em; vertical-align: super; line-height: 0; margin-left: 0.05em; }
